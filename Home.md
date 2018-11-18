@@ -8,25 +8,21 @@
 > * http://myopenlab.org/Downloads/DeveloperPreview/distribution_win64_java32_3.12.0.zip
 > * http://myopenlab.org/Downloads/DeveloperPreview/distribution_win64_java64_3.12.0.zip
 
-MyOpenLab, RaspBerry e Arduino
+# MyOpenLab, RaspBerry e Arduino
 https://www.youtube.com/watch?v=oXuQiDlD284
 
+## 1. Installation in Linux
+sudo apt-get update <br />
+sudo apt-get install arduino<br />
+sudo apt-get install librxtx-java<br />
 
-sudo apt-get update
+## 2. Open Arduino IDE, connect and upload "Standard Firmata"
 
-sudo apt-get install arduino
+sudo cp /usr/share/arduino/lib/RXTXcomm.jar /usr/lib/jvm/jdk-8-oracle-arm32-vfp-hflt/jre/lib/ext<br />
+sudo cp /usr/lib/jni/librxtxSerial.so /usr/lib/jvm/jdk-8-oracle-arm32-vfp-hflt/jre/lib/arm<br />
+sudo cp /usr/lib/jni/librxtxParallel.so /usr/lib/jvm/jdk-8-oracle-arm32-vfp-hflt/jre/lib/arm<br />
 
-sudo apt-get install librxtx-java
-
-Open Arduino IDE, connect and upload "Standard Firmata"
-
-sudo cp /usr/share/arduino/lib/RXTXcomm.jar /usr/lib/jvm/jdk-8-oracle-arm32-vfp-hflt/jre/lib/ext
-
-sudo cp /usr/lib/jni/librxtxSerial.so /usr/lib/jvm/jdk-8-oracle-arm32-vfp-hflt/jre/lib/arm
-
-sudo cp /usr/lib/jni/librxtxParallel.so /usr/lib/jvm/jdk-8-oracle-arm32-vfp-hflt/jre/lib/arm
-
-Reboot the Raspberry
+##  3. Reboot the Raspberry
 
 Go to your MyOpenLab "distribution" folder and find the folder "lib" to rename de old driver:
 
