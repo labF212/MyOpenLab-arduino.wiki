@@ -1,5 +1,10 @@
 # Welcome to the MyOpenLab-arduino wiki!
 
+#Pré-Requesitos:
+1. Arduino IDE
+2. Descarregar SandardFirmata para o Arduino. 
+3. Java da Oracle
+
 # Download and Installation of MyOpenlab
 * Stable version 3.11: https://myopenlab.org/descargar-myopenlab/
 * Alfa version 3.12:
@@ -8,7 +13,7 @@
 > * http://myopenlab.org/Downloads/DeveloperPreview/distribution_win64_java32_3.12.0.zip
 > * http://myopenlab.org/Downloads/DeveloperPreview/distribution_win64_java64_3.12.0.zip
 
-# MyOpenLab, RaspBerry e Arduino
+# Instalar MyOpenLab em RaspberryPI
 https://www.youtube.com/watch?v=oXuQiDlD284
 
 ## 1. Installation in Linux
