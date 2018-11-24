@@ -45,5 +45,6 @@ Vá ao terminal e faça os seguintes comandos:
 3. sudo add-apt-repository ppa:webupd8team/java
 4. sudo apt-get update
 5. sudo apt-get install oracle-java8-set-default
+
 Colocar StandardFirmata no Arduino para se poder fazer a comunicação.
 
