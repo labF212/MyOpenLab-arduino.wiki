@@ -1,6 +1,6 @@
 # Welcome to the MyOpenLab-arduino wiki!
 
-#Pré-Requesitos:
+# Pré-Requesitos:
 1. Arduino IDE
 2. Descarregar SandardFirmata para o Arduino. 
 3. Java da Oracle
@@ -16,9 +16,9 @@
 # Instalar MyOpenLab em RaspberryPI
 https://www.youtube.com/watch?v=oXuQiDlD284
 
-## 1. Installation in Linux
+## 1. Installation in RaspberryPI
 sudo apt-get update <br />
-sudo apt-get install arduino<br />
+sudo apt-get install arduino (no caso do arduino IDE deve fazer o download do site pois o arduino da distribuição é muito antigo.)<br />
 sudo apt-get install librxtx-java<br />
 
 ## 2. Open Arduino IDE, connect and upload "Standard Firmata"
@@ -38,5 +38,12 @@ Go to your MyOpenLab "distribution" folder and find the folder "lib" to rename d
 Pelo sim pelo não fazer na directoria do myopenlab (supra poderes...):
 sudo chmod +x *
 
-
+# Instalação em Ubuntu e derivados
+Vá ao terminal e faça os seguintes comandos:
+1. sudo apt-get update
+2. sudo apt-get install arduino (instalar Arduino IDE)
+3. sudo add-apt-repository ppa:webupd8team/java
+4. sudo apt-get update
+5. sudo apt-get install oracle-java8-set-default
+Colocar StandardFirmata no Arduino para se poder fazer a comunicação.
 
