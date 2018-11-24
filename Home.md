@@ -46,5 +46,7 @@ Vá ao terminal e faça os seguintes comandos:
 4. sudo apt-get update
 5. sudo apt-get install oracle-java8-set-default
 
-Colocar StandardFirmata no Arduino para se poder fazer a comunicação.
+Colocar StandardFirmata no Arduino para se poder fazer a comunicação através do Arduino IDE.
+
+Executar o MyOpennLab fazendo sh ./start_linux_mac na pasta onde colocou o MyOpenLab. Pode-se criar um atalho no ambiente de trabalho usado o ficheiro: myopenlab.desktop, fazendo umas pequenas alterações. 
 
