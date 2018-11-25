@@ -1,3 +1,9 @@
+# O que é o MyOpenLab
+
+MyOpenLab é uma ferramenta gratuita cujo projeto foi iniciado por Carmelo Daniel Salafia e transferido em 2017 para o atual programador, engenheiro Javier Velásquez. Esta ferramenta está disponível gratuitamente sob uma Licença Pública Geral GNU. Foi traduzido e documentado em espanhol pelo professor José Manuel Ruiz Gutiérrez.
+O uso de ambientes de simulação e modelação de sistemas físicos, eletrónicos e de controlo graças a ferramentas caras sob licenças e com restrições de utilização. O MyOpenLab, faz a modelação e simulação com uma ferramenta GNU gratuita e aberta, como o MyOpenLab, que compete no campo educacional com as excelentes ferramentas de programação visual, como o Labview.
+
+
 # Welcome to the MyOpenLab-arduino wiki!
 
 # Pré-Requesitos:
