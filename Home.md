@@ -43,13 +43,13 @@ Pelo sim pelo não fazer na directoria do myopenlab (supra poderes...):
 sudo chmod +x *
 
 # Instalação em Ubuntu e derivados (fonte: https://www.linuxuprising.com/2019/09/install-oracle-java-13-on-ubuntu-linux.html)
-Vá ao terminal e faça os seguintes comandos:
-sudo add-apt-repository ppa:linuxuprising/java
-sudo apt update
-sudo apt install oracle-java13-installer
-sudo apt install oracle-java13-set-default
+Vá ao terminal e faça os seguintes comandos:<br />
+sudo add-apt-repository ppa:linuxuprising/java<br />
+sudo apt update<br />
+sudo apt install oracle-java13-installer<br />
+sudo apt install oracle-java13-set-default<br />
 
-Verificar se java está instalado:
+Verificar se java está instalado:<br />
 java -version
 
 
