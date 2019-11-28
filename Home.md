@@ -42,13 +42,16 @@ Go to your MyOpenLab "distribution" folder and find the folder "lib" to rename d
 Pelo sim pelo não fazer na directoria do myopenlab (supra poderes...):
 sudo chmod +x *
 
-# Instalação em Ubuntu e derivados
+# Instalação em Ubuntu e derivados (fonte: https://www.linuxuprising.com/2019/09/install-oracle-java-13-on-ubuntu-linux.html)
 Vá ao terminal e faça os seguintes comandos:
-1. sudo apt-get update
-2. sudo apt-get install arduino (instalar Arduino IDE)
-3. sudo add-apt-repository ppa:webupd8team/java
-4. sudo apt-get update
-5. sudo apt-get install oracle-java8-set-default
+sudo add-apt-repository ppa:linuxuprising/java
+sudo apt update
+sudo apt install oracle-java13-installer
+sudo apt install oracle-java13-set-default
+
+Verificar se java está instalado:
+java -version
+
 
 Colocar StandardFirmata no Arduino para se poder fazer a comunicação através do Arduino IDE.
 
