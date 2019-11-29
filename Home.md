@@ -7,7 +7,7 @@ MyOpenLab é uma ferramenta gratuita e aberta para Simulação e Modelação de 
 # Pré-Requesitos:
 1. Arduino IDE
 2. Descarregar StandardFirmata para o Arduino. 
-3. Java da Oracle
+3. Java da Oracle versão 8 (https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 # Download and Installation of MyOpenlab
 * Stable version 3.11: https://myopenlab.org/descargar-myopenlab/
